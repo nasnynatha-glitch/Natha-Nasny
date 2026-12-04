@@ -118,7 +118,8 @@ export const PAGE_META: Record<string, PageMeta> = {
 };
 
 export const STUDIO_IMAGES = {
-  portrait: '/src/assets/images/portrait_natha_nasny_1796365771459.jpg',
+  portrait: '/assets/aistudio/WhatsApp_Image_2026-11-27_at_1.11.44_PM_1_85e0c698.png',
+  aboutPortrait: '/assets/aistudio/WhatsApp_Image_2026-11-27_at_1.11.44_PM_1_85e0c698.png',
   workspace: '/src/assets/images/workspace_creative_studio_1796365771805.jpg',
   canvaBrand: '/src/assets/images/portfolio_canva_brand_1796365771849.jpg',
   wordpressMockup: '/src/assets/images/portfolio_wordpress_mockup_1796365772204.jpg',

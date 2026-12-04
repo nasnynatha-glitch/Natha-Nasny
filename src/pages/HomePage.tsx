@@ -26,62 +26,45 @@ export default function HomePage() {
       <PageSEO meta={PAGE_META.home} />
 
       {/* Hero Section */}
-      <section className="max-w-[1200px] mx-auto px-6 lg:px-8 pt-12 pb-16 lg:pt-20 lg:pb-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-          <div className="lg:col-span-7 flex flex-col justify-between space-y-8">
-            <div className="space-y-6">
-              <p className="text-xs sm:text-sm font-medium tracking-wide text-[#344E41]/80">
-                {BRAND.role} &middot; {BRAND.certification}
-              </p>
+      <section className="max-w-[1200px] mx-auto px-6 lg:px-8 pt-14 pb-16 lg:pt-24 lg:pb-24">
+        <div className="max-w-4xl space-y-8">
+          <div className="space-y-6">
+            <p className="text-xs sm:text-sm font-medium tracking-wide text-[#344E41]/80">
+              {BRAND.role} &middot; {BRAND.certification}
+            </p>
 
-              <h1 className="font-editorial font-semibold text-[clamp(2.5rem,4.5vw,4.1rem)] leading-[1.06] tracking-tight text-[#344E41] max-w-2xl">
-                Helping Brands Build a Powerful Digital Presence.
-              </h1>
+            <h1 className="font-editorial font-semibold text-[clamp(2.65rem,5vw,4.5rem)] leading-[1.06] tracking-tight text-[#344E41]">
+              Helping Brands Build a Powerful Digital Presence.
+            </h1>
 
-              <p className="text-base sm:text-lg leading-relaxed text-[#252525]/85 max-w-xl">
-                I&apos;m Natha Nasny, a creative digital marketer passionate about building
-                meaningful digital experiences through creative design, strategic marketing
-                and effective online solutions.
-              </p>
+            <p className="text-base sm:text-lg leading-relaxed text-[#252525]/85 max-w-2xl">
+              I&apos;m Natha Nasny, a creative digital marketer passionate about building
+              meaningful digital experiences through creative design, strategic marketing
+              and effective online solutions.
+            </p>
 
-              <div className="flex flex-wrap items-center gap-4 pt-2">
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-medium bg-[#344E41] text-[#F8F7F2] hover:bg-[#2a3f35] transition-colors whitespace-nowrap shrink-0"
-                >
-                  Grow Your Business With Me
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-                <Link
-                  to="/portfolio"
-                  className="inline-flex items-center justify-center px-6 py-3.5 text-sm font-medium text-[#344E41] border border-[#344E41]/30 hover:bg-[#EDE6D6] transition-colors whitespace-nowrap shrink-0"
-                >
-                  Explore My Work
-                </Link>
-              </div>
-            </div>
-
-            <div className="pt-6 border-t border-[#344E41]/15 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#252525]/75">
-              <span className="font-bodoni italic text-base text-[#344E41]">
-                {BRAND.tagline}
-              </span>
-              <span>Canva &middot; WordPress &amp; Elementor &middot; SEO &middot; Social Media</span>
+            <div className="flex flex-wrap items-center gap-4 pt-2">
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-medium bg-[#344E41] text-[#F8F7F2] hover:bg-[#2a3f35] transition-colors whitespace-nowrap shrink-0"
+              >
+                Grow Your Business With Me
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                to="/portfolio"
+                className="inline-flex items-center justify-center px-6 py-3.5 text-sm font-medium text-[#344E41] border border-[#344E41]/30 hover:bg-[#EDE6D6] transition-colors whitespace-nowrap shrink-0"
+              >
+                Explore My Work
+              </Link>
             </div>
           </div>
 
-          <div className="lg:col-span-5 flex flex-col">
-            <div className="flex-1 overflow-hidden border border-[#344E41]/15 bg-[#EDE6D6]">
-              <EditorialImage
-                src={STUDIO_IMAGES.workspace}
-                alt="Creative digital marketing studio desk of Natha Nasny with laptop, strategy notebook, and natural morning light"
-                fallbackTitle="Creative Digital Marketing Studio"
-                loading="eager"
-                className="w-full h-72 sm:h-96 lg:h-full object-cover"
-              />
-            </div>
-            <p className="text-xs text-[#252525]/70 mt-3">
-              Dedicated creative digital marketing studio for startups, SMEs, and growing brands.
-            </p>
+          <div className="pt-6 border-t border-[#344E41]/15 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#252525]/75">
+            <span className="font-bodoni italic text-base text-[#344E41]">
+              {BRAND.tagline}
+            </span>
+            <span>Canva &middot; WordPress &amp; Elementor &middot; SEO &middot; Social Media</span>
           </div>
         </div>
       </section>
@@ -91,12 +74,12 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-8 py-16 lg:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
             <div className="lg:col-span-5">
-              <div className="aspect-[3/4] max-w-md mx-auto lg:mx-0 overflow-hidden border border-[#344E41]/15 bg-[#F8F7F2]">
+              <div className="aspect-[3/4] max-w-md mx-auto lg:mx-0 overflow-hidden flex items-end justify-center">
                 <EditorialImage
                   src={STUDIO_IMAGES.portrait}
-                  alt="Editorial portrait of Natha Nasny, Creative Digital Marketer, seated in a warm minimalist studio"
+                  alt="Portrait of Natha Nasny, Creative Digital Marketer"
                   fallbackTitle="Natha Nasny"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain object-bottom"
                 />
               </div>
             </div>

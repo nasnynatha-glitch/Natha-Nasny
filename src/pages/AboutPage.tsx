@@ -43,13 +43,13 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="aspect-[3/4] lg:h-full w-full overflow-hidden border border-[#344E41]/15 bg-[#EDE6D6]">
+            <div className="aspect-[3/4] lg:h-full w-full overflow-hidden flex items-end justify-center">
               <EditorialImage
-                src={STUDIO_IMAGES.portrait}
-                alt="Portrait of Natha Nasny, Creative Digital Marketer, in her natural-light studio"
+                src={STUDIO_IMAGES.aboutPortrait}
+                alt="Portrait of Natha Nasny, Creative Digital Marketer"
                 fallbackTitle="Natha Nasny"
                 loading="eager"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain object-bottom"
               />
             </div>
           </div>
